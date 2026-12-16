@@ -1,0 +1,9 @@
+{
+  "package_name": "A",
+  "repo": "repo_cycle.json",
+  "test_mode": true,
+  "package_version": "1.0.0",
+  "image_file": "graph_A.svg",
+  "ascii_tree": true,
+  "max_depth": 3
+}
